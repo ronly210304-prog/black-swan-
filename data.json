@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-18T15:32:24.981758+00:00",
+  "updated_at": "2026-12-18T23:40:30.349934+00:00",
   "news": [
+    {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
+      "tag": "ndx",
+      "title_ko": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락",
+      "desc_ko": "의원들이 하워드 러트닉 상무부 장관에게 미국 반도체 수출 통제에 대해 질문했습니다. 도널드 트럼프 대통령은 러트닉 장관이 자신을 잘 변호했다고 말했다."
+    },
     {
       "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
       "description": "The central bank's famous \"dot plot\" faces an uncertain future.",
       "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "pubDate": "Fri, 18 Dec 2026 15:02:49 GMT",
+      "pubDate": "Fri, 18 Dec 2026 17:11:02 GMT",
       "tag": "ndx",
       "title_ko": "연준은 금리 신호 방식에 대해 재고하고 있습니다. '점도표'를 대체할 수 있는 것은 무엇일까요?",
       "desc_ko": "미 연준의 유명한 '점도표'의 미래는 불확실합니다."
@@ -14,7 +23,7 @@
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
       "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "pubDate": "Fri, 18 Dec 2026 14:48:16 GMT",
+      "pubDate": "Fri, 18 Dec 2026 19:54:20 GMT",
       "tag": "ndx",
       "title_ko": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다.",
       "desc_ko": "윌리엄스 총재는 CNBC와의 생방송 인터뷰에서 AI가 경제에서 수요를 창출하고 있으며, 이는 가격 상승을 유발하고 있다고 밝혔습니다."
@@ -26,7 +35,7 @@
       "pubDate": "Thu, 17 Dec 2026 14:30:01 GMT",
       "tag": "ndx",
       "title_ko": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다.",
-      "desc_ko": "JPMorgan은 약 11,000명의 자산 관리사 각자에게 최고의 은행원들의 행동을 모방하도록 설계된 시스템에서 나온 25명 이상의 AI 에이전트를 제공하고 있습니다."
+      "desc_ko": "JPMorgan은 약 11,000명의 자산 관리사 각자에게 최고의 뱅커들의 행동을 모방하도록 설계된 시스템에서 나온 25명 이상의 AI 에이전트를 제공하고 있습니다."
     },
     {
       "title": "Chicago Fed&apos;s Goolsbee warns AI is posing &apos;dangerous&apos; inflation threat",
@@ -35,7 +44,7 @@
       "pubDate": "Thu, 17 Dec 2026 19:40:59 GMT",
       "tag": "ndx",
       "title_ko": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고",
-      "desc_ko": "이 정책 입안자는 에너지 및 관세로 인한 가격 상승이 둔화되기 시작했다는 징후가 점점 더 많이 나타나고 있다고 언급했습니다."
+      "desc_ko": "이 정책 입안자는 에너지 및 관세로 인한 가격 상승이 둔화되기 시작하고 있다는 징후가 증가하고 있다고 언급했습니다."
     },
     {
       "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here&apos;s why",
@@ -43,7 +52,7 @@
       "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
       "pubDate": "Thu, 17 Dec 2026 13:51:23 GMT",
       "tag": "ndx",
-      "title_ko": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유를 알아보세요.",
+      "title_ko": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유",
       "desc_ko": "Threat Point의 줄피카르 람잔(Zulfikar Ramzan)은 소규모 기업들이 단순히 인프라뿐만 아니라 비즈니스 소프트웨어를 겨냥한 침해를 방지하기 위한 솔루션을 개발하고 있다고 말합니다."
     },
     {
@@ -52,7 +61,7 @@
       "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
       "pubDate": "Thu, 17 Dec 2026 05:07:40 GMT",
       "tag": "ndx",
-      "title_ko": "중소기업은 자신들의 손실에 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다.",
+      "title_ko": "중소기업은 자신들의 손실에 대해 베팅하고 있습니다. 그것이 어떻게 성과를 낼 수 있는지 알아보겠습니다.",
       "desc_ko": null
     },
     {
@@ -62,7 +71,7 @@
       "pubDate": "Wed, 16 Dec 2026 22:11:21 GMT",
       "tag": "ndx",
       "title_ko": "찰스 슈왑의 Thinkorswim 거래 플랫폼이 서비스 중단을 겪고 있습니다.",
-      "desc_ko": "온라인 거래 플랫폼의 데스크톱 버전 사용자들이 수요일 아침에 문제를 신고했습니다. 이 회사는 오후에 문제에 대해 인지하고 있다고 확인했습니다."
+      "desc_ko": "온라인 거래 플랫폼의 데스크톱 버전 사용자들이 수요일 아침에 문제를 보고했습니다. 이 회사는 오후에 문제에 대해 인지하고 있다고 확인했습니다."
     },
     {
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
@@ -71,7 +80,7 @@
       "pubDate": "Wed, 16 Dec 2026 23:48:39 GMT",
       "tag": "ndx",
       "title_ko": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해",
-      "desc_ko": "미국 검찰총장인 지닌 피로(Jeanine Pirro)는 JP모건 체이스와 캐피털 원(Capital One)이 정치적, 종교적 신념을 이유로 트럼프 전 대통령과 다른 고객들의 계좌를 해지했다고 비난했습니다."
+      "desc_ko": "미국 연방 검사인 자니n 피로는 JP모건 체이스와 캐피털 원이 정치적, 종교적 신념을 이유로 트럼프 전 대통령과 다른 고객들의 은행 계좌를 폐쇄했다고 비난했습니다."
     },
     {
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -88,7 +97,7 @@
       "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
       "pubDate": "Tue, 15 Dec 2026 19:25:23 GMT",
       "tag": "ndx",
-      "title_ko": "예측 시장은 S&amp;P 500 지수가 연말에 상승세를 보일 가능성이 낮다고 보고 있습니다.",
+      "title_ko": "S&amp;P 500 지수가 연말에 상승세를 보일 가능성이 낮다고 예측 시장이 전망합니다.",
       "desc_ko": "S&P 500 지수가 연말에 상승세를 보일 확률은 70%이지만, 이는 이달 초 90%를 넘던 확률보다 낮은 수치입니다."
     },
     {
@@ -98,7 +107,7 @@
       "pubDate": "Tue, 15 Dec 2026 20:34:26 GMT",
       "tag": "ndx",
       "title_ko": "뉴욕 연방준비은행 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급",
-      "desc_ko": "윌리엄스 총재는 인플레이션이 계속 하락할 것이라는 확신을 표명했지만, 중앙은행이 계속 금리를 인상해야 한다고 보고 있습니다."
+      "desc_ko": "윌리엄스 총재는 인플레이션이 계속 하락할 것이라는 확신을 표명했지만, 중앙은행이 계속 금리를 인상해야 할 필요가 있다고 보고 있습니다."
     },
     {
       "title": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint",
@@ -107,7 +116,7 @@
       "pubDate": "Tue, 15 Dec 2026 03:30:00 GMT",
       "tag": "ndx",
       "title_ko": "중국 경제, 주요 경제 지표 부진으로 11월에도 지속적인 부진세 보여",
-      "desc_ko": "11월에도 중국의 투자 부진이 지속되었으며, 세계 2위 경제 대국의 주요 경제 지표는 예상보다 저조한 성적을 보였다."
+      "desc_ko": "11월에도 중국의 투자 부진이 지속되었으며, 세계 2위 경제 대국의 주요 경제 지표는 예상보다 훨씬 부진한 모습을 보였습니다."
     },
     {
       "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
@@ -125,106 +134,97 @@
       "pubDate": "Mon, 14 Dec 2026 14:35:08 GMT",
       "tag": "ndx",
       "title_ko": "JP모건 체이스 M&amp;A 책임자, 내년 AI 인프라 지출이 한계에 도달할 수 있다고 밝혀",
-      "desc_ko": "JP모건의 글로벌 M&A 책임자인 찰리 부카에르트(Charlie Bouckaert)는 AI 인프라 지출이 2027년에 \"최대 속도\"에 도달한 후 제약이 발생하면서 정체될 것으로 전망했습니다."
-    },
-    {
-      "title": "St. Louis Fed President Musalem sees &apos;a few more&apos; rate hikes to control inflation",
-      "description": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "pubDate": "Mon, 14 Dec 2026 14:31:33 GMT",
-      "tag": "ndx",
-      "title_ko": "세인트루이스 연방준비은행 총재 무살렘, 인플레이션 통제를 위한 '몇 차례 더' 금리 인상 전망",
-      "desc_ko": "무살렘 총재는 월요일 CNBC와의 인터뷰에서 인플레이션에 대해 매파적인 입장을 밝혔다."
-    },
-    {
-      "title": "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
-      "description": "&#x201c;She makes $40,000 a year, and I make close to $150,000.&#x201d;",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 15:18:00 GMT",
-      "tag": "general",
-      "title_ko": "‘너무 스트레스를 받아요’: 아내는 45만 달러짜리 집을 사고 싶어 하지만, 우리에게는 세 명의 자녀가 있고 현금은 8만 달러밖에 없습니다. 누가 옳은 걸까요?",
-      "desc_ko": "\"그녀는 연봉이 4만 달러이고, 저는 15만 달러에 가깝습니다.\""
-    },
-    {
-      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-      "description": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
-      "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 15:17:00 GMT",
-      "tag": "general",
-      "title_ko": "Z세대와 밀레니얼 세대는 이전 세대보다 더 일찍 401(k)에 저축하고 있습니다. 그렇다면 왜 그들은 그 돈을 빼서 쓰고 있을까요?",
-      "desc_ko": "일상적인 비용과 단기 목표로 인해 Z세대와 밀레니얼 세대는 미래를 위한 저축이 어렵습니다."
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "description": "&#x201c;I cannot get my head around spending.&#x201d;",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 15:00:00 GMT",
-      "tag": "general",
-      "title_ko": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?",
-      "desc_ko": "\"저는 지출에 대해 잘 이해하지 못합니다.\""
-    },
-    {
-      "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
-      "description": "&#x201c;I&#x2019;ve enjoyed not having to take required minimum distributions while still working.&#x201d;",
-      "link": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 15:00:00 GMT",
-      "tag": "general",
-      "title_ko": "만 75세에 크리스마스 직전에 은퇴한다면, 즉시 RMD를 인출해야 하나요?",
-      "desc_ko": "\"저는 아직 일하고 있는 동안 필수 최소 인출액을 인출하지 않아도 되는 것이 좋았습니다.\""
-    },
-    {
-      "title": "Micron&#x2019;s days of blowout earnings forecasts may be in the past",
-      "description": "Micron&#x2019;s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 14:32:00 GMT",
-      "tag": "general",
-      "title_ko": "마이크론의 폭발적인 실적 전망은 과거의 일이 될 수 있습니다.",
-      "desc_ko": "마이크론의 전망치는 목요일에 근소한 차이로 예상을 상회했으며, 이 차트는 메모리 칩 대기업에 대한 놀라움의 요소가 사라졌음을 보여줍니다."
-    },
-    {
-      "title": "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "description": "&#x201c;He&#x2019;s promised to pay me back in full by the end of March.&#x201d;",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 14:15:00 GMT",
-      "tag": "general",
-      "title_ko": "'아내는 제가 동생에게 돈을 주는 것이 어리석은 짓이라고 생각합니다': 동생이 자녀들의 크리스마스 선물을 사기 위해 2,000달러가 필요합니다. 돈을 빌려줘야 할까요?",
-      "desc_ko": "\"그는 3월 말까지 전액을 상환하겠다고 약속했습니다.\""
+      "desc_ko": "JP모건의 글로벌 M&A 책임자인 찰리 부카에르트(Charlie Bouckaert)는 AI 인프라 지출이 제약이 가해지기 전에 2027년에 \"최대 속도\"에 도달할 것으로 예상된다고 밝혔습니다."
     },
     {
       "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
       "description": "&#x201c;I&#x2019;m referring to banks and other institutions being cyber attacked, not me being scammed personally.&#x201d;",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 14:04:00 GMT",
+      "pubDate": "Fri, 18 Dec 2026 23:32:00 GMT",
       "tag": "general",
-      "title_ko": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악성 AI 에이전트가 내 은행 계좌와 평생 모은 자산을 탕진할 수 있을까요?",
-      "desc_ko": "“저는 개인적으로 사기를 당한 것이 아니라 은행과 다른 기관이 사이버 공격을 받은 것을 말하는 겁니다.”"
+      "title_ko": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?",
+      "desc_ko": "\"저는 개인적으로 사기를 당한 것이 아니라 은행과 다른 기관이 사이버 공격을 받은 것을 말하는 겁니다.\""
     },
     {
-      "title": "Nike tests Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest",
-      "description": "Revenue drops again, with particular weakness in Greater China.",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 14:03:00 GMT",
+      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "description": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+      "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 23:12:00 GMT",
       "tag": "general",
-      "title_ko": "나이키, 수년이 걸리는 턴어라운드로 월스트리트의 인내심 시험",
-      "desc_ko": "매출이 다시 하락했으며, 특히 중국 본토 지역에서 부진했습니다."
+      "title_ko": "주가 급등으로 기업 가치가 2조 달러를 넘어선 Anthropic, 이제는 희소한 영역에 진입",
+      "desc_ko": "지금까지 단 7개의 다른 미국 기업만이 이 시가총액 기준을 넘었습니다."
     },
     {
-      "title": "Missed RMDs cost Americans over $1 billion a year. Here&#x2019;s an easy fix.",
-      "description": "The average person who misses a retirement withdrawal pays more than $1,000 in IRS penalties that could have been avoided.",
-      "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 13:57:00 GMT",
+      "title": "Why cybersecurity stocks are a &#x2018;contra-AI trade&#x2019; built to win in almost any scenario, according to BofA",
+      "description": "&#x201c;Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,&#x201d; an analyst says.",
+      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 22:01:00 GMT",
       "tag": "general",
-      "title_ko": "RMD 미지급으로 인해 미국인들이 연간 10억 달러 이상을 손해보고 있습니다. 간단한 해결책이 있습니다.",
-      "desc_ko": "은퇴 자금을 인출하지 못한 일반인은 피할 수 있었던 국세청 벌금을 1,000달러 이상 납부합니다."
+      "title_ko": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유",
+      "desc_ko": "한 분석가는 \"AI 지출이 가속화되든, 정체되든, 둔화되든 수요는 유지된다\"며 \"성능이 뛰어난 모델이 공격자들의 손에 있기 때문\"이라고 말합니다."
     },
     {
-      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here&#x2019;s what it means for Social Security.",
-      "description": "Census data flash a warning sign for an aging America",
-      "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 13:33:00 GMT",
+      "title": "How Nvidia&#x2019;s stock faded from the market&#x2019;s hottest AI trade to one of its biggest laggards",
+      "description": "Nvidia&#x2019;s stock performance ranks second-to-last in a major chip index for the year.",
+      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 21:47:00 GMT",
       "tag": "general",
-      "title_ko": "1930년대 이후 처음으로 미국을 떠나는 사람이 미국으로 이주하는 사람보다 많아졌습니다. 이것이 사회보장제도에 미치는 영향은 다음과 같습니다.",
-      "desc_ko": "인구 조사 데이터가 고령화되는 미국에 대한 경고 신호를 보냅니다."
+      "title_ko": "Nvidia 주가가 시장에서 가장 인기 있는 AI 거래에서 가장 부진한 종목 중 하나로 추락한 이유",
+      "desc_ko": "Nvidia의 주가 성과는 올해 주요 반도체 지수에서 뒤에서 두 번째로 낮은 수준입니다."
+    },
+    {
+      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "description": "One cannabis ETF finished down by 25% on Friday following the DEA judge&#x2019;s recommendation.",
+      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 21:37:00 GMT",
+      "tag": "general",
+      "title_ko": "판사가 기호용 대마초의 재분류를 반대하는 의견을 제시한 후 대마초 관련 주가가 하락했습니다.",
+      "desc_ko": "한 대마 ETF는 DEA 판사의 권고 이후 금요일에 25% 하락으로 마감했습니다."
+    },
+    {
+      "title": "Perella Weinberg&#x2019;s stock plunge exposes Wall Street&#x2019;s increasing run-on-the-rainmaker risk",
+      "description": "You&#x2019;ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+      "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 20:47:00 GMT",
+      "tag": "general",
+      "title_ko": "Perella Weinberg의 주가 폭락으로 월스트리트의 '러닝 온 더 레인메이커' 리스크 증가 노출",
+      "desc_ko": "은행에 대한 대규모 인출 사태에 대해 들어보셨을 겁니다. 하지만 2026년 월스트리트 기업들에 대한 가장 큰 위협 중 하나는 '레인메이커'에 대한 뱅크런이었습니다."
+    },
+    {
+      "title": "Warren Buffett&#x2019;s will is full of information &#x2014; but is it too much information?",
+      "description": "When you&#x2019;re planning for yourself, you might choose a trust instead to protect your heirs.",
+      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 18:37:00 GMT",
+      "tag": "general",
+      "title_ko": "워런 버핏의 유언장은 정보로 가득 차 있습니다. 하지만 정보가 너무 많은 것일까요?",
+      "desc_ko": "본인을 위해 계획을 세울 때는 상속인을 보호하기 위해 신탁을 선택할 수도 있습니다."
+    },
+    {
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "description": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they&#x2019;re working out how to make money doing it.",
+      "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 18:25:00 GMT",
+      "tag": "general",
+      "title_ko": "이 앱은 낯선 사람들에게 사용자의 충동 구매에 대한 거부권을 부여합니다. 1백만 명 이상의 사용자가 가입했습니다.",
+      "desc_ko": "중국에서 새롭게 등장한 앱들이 소비자들이 바지 한 벌이나 테이크아웃 커피와 같은 물건을 구매하려는 유혹을 이겨내는 데 도움을 주고 있습니다. 이제 그들은 이를 통해 수익을 창출하는 방법을 모색하고 있습니다."
+    },
+    {
+      "title": "My best friend paused paying off her $61,000 in student loans for years. Here&#x2019;s what experts say she should do.",
+      "description": "We know it&#x2019;s scary, but recent changes to federal loans mean now is the time to check on your repayment plan &#x2014; no matter how long it&#x2019;s been",
+      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 18:24:00 GMT",
+      "tag": "general",
+      "title_ko": "제 가장 친한 친구는 61,000달러의 학자금 대출 상환을 수년간 중단했습니다. 전문가들이 그녀가 해야 할 일에 대해 말하는 내용입니다.",
+      "desc_ko": "걱정되는 일이겠지만, 최근 연방 대출에 대한 변경 사항으로 인해 얼마나 오랜 시간이 지났는지에 관계없이 지금이 상환 계획을 확인할 때입니다."
+    },
+    {
+      "title": "Are you wealthy for your age? Here&#x2019;s the net worth that puts you in the top 10% for your age group.",
+      "description": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 18:18:00 GMT",
+      "tag": "general",
+      "title_ko": "본인의 연령대에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다.",
+      "desc_ko": "현재 많은 젊은 미국인들에게 경제 상황이 어렵지만, 시간이 지남에 따라 여전히 순자산 사다리를 올라갈 수 있습니다."
     }
   ],
   "assets": {
@@ -339,12 +339,12 @@
         25728.48046875,
         26252.6796875,
         27406.2890625,
-        27432.767578125
+        27826.76171875
       ],
-      "last": 27432.767578125,
-      "chg_pct": 0.09661474256735667,
-      "rsi14": 53.38087553246451,
-      "ma20": 26614.42490234375
+      "last": 27826.76171875,
+      "chg_pct": 1.5342195920473316,
+      "rsi14": 55.99814043854648,
+      "ma20": 26634.124609375
     },
     "es": {
       "live": true,
@@ -448,12 +448,12 @@
         6899.0,
         6972.25,
         7196.25,
-        7303.0
+        7373.0
       ],
-      "last": 7303.0,
-      "chg_pct": 1.4834114990446412,
-      "rsi14": 51.55646638791623,
-      "ma20": 7202.675
+      "last": 7373.0,
+      "chg_pct": 2.456140350877193,
+      "rsi14": 54.132931858286206,
+      "ma20": 7206.175
     },
     "nq": {
       "live": true,
@@ -557,12 +557,12 @@
         25748.5,
         26249.0,
         27385.75,
-        27726.5
+        28126.0
       ],
-      "last": 27726.5,
-      "chg_pct": 1.2442602448353615,
-      "rsi14": 55.021705929713995,
-      "ma20": 26663.55
+      "last": 28126.0,
+      "chg_pct": 2.7030481180906127,
+      "rsi14": 57.49439877757765,
+      "ma20": 26683.525
     },
     "gold": {
       "live": true,
@@ -666,12 +666,12 @@
         3738.10009765625,
         3638.800048828125,
         3734.60009765625,
-        3655.5
+        3675.10009765625
       ],
-      "last": 3655.5,
-      "chg_pct": -2.1180339417302383,
-      "rsi14": 42.17294666930127,
-      "ma20": 3688.0550170898437
+      "last": 3675.10009765625,
+      "chg_pct": -1.5932094051339218,
+      "rsi14": 43.25807323180455,
+      "ma20": 3689.035021972656
     },
     "wti": {
       "live": true,
@@ -775,12 +775,12 @@
         76.08000183105469,
         78.33999633789062,
         81.51000213623047,
-        81.44999694824219
+        81.05000305175781
       ],
-      "last": 81.44999694824219,
-      "chg_pct": -0.07361696284585113,
-      "rsi14": 45.557493790450316,
-      "ma20": 81.80850028991699
+      "last": 81.05000305175781,
+      "chg_pct": -0.5643467947698542,
+      "rsi14": 44.797740414284284,
+      "ma20": 81.78850059509277
     },
     "zn": {
       "live": true,
@@ -884,12 +884,12 @@
         107.1875,
         106.84375,
         106.375,
-        106.171875
+        106.203125
       ],
-      "last": 106.171875,
-      "chg_pct": -0.190951821386604,
-      "rsi14": 47.03605363177186,
-      "ma20": 106.49453125
+      "last": 106.203125,
+      "chg_pct": -0.16157461809635723,
+      "rsi14": 47.42752091660008,
+      "ma20": 106.49609375
     },
     "dxy": {
       "live": true,
@@ -993,12 +993,12 @@
         105.72000122070312,
         106.62000274658203,
         106.05000305175781,
-        106.33200073242188
+        106.44100189208984
       ],
-      "last": 106.33200073242188,
-      "chg_pct": 0.26591011084312105,
-      "rsi14": 68.6018874538903,
-      "ma20": 104.96809997558594
+      "last": 106.44100189208984,
+      "chg_pct": 0.36869290813806377,
+      "rsi14": 69.2920695858892,
+      "ma20": 104.97355003356934
     },
     "vix": {
       "live": true,
@@ -1102,16 +1102,17 @@
         25.399999618530273,
         23.770000457763672,
         20.3799991607666,
-        19.1299991607666
+        17.389999389648438
       ],
-      "last": 19.1299991607666,
-      "chg_pct": -6.133464433140736,
-      "rsi14": 44.325267433396576,
-      "ma20": 23.00999984741211
+      "last": 17.389999389648438,
+      "chg_pct": -14.671245801001762,
+      "rsi14": 41.988056807921836,
+      "ma20": 22.9229998588562
     },
     "hsi": {
       "live": true,
       "closes": [
+        25807.919921875,
         25858.880859375,
         25884.4296875,
         26009.400390625,
@@ -1210,13 +1211,12 @@
         22332.369140625,
         22126.359375,
         21956.810546875,
-        21872.669921875,
-        22006.640625
+        21872.669921875
       ],
-      "last": 22006.640625,
-      "chg_pct": 0.612502742479623,
-      "rsi14": 37.04589976226683,
-      "ma20": 22348.073828125
+      "last": 21872.669921875,
+      "chg_pct": -0.3832096871281485,
+      "rsi14": 33.513136902102886,
+      "ma20": 22368.2818359375
     },
     "n225": {
       "live": true,
@@ -1439,6 +1439,7 @@
     "sse": {
       "live": true,
       "closes": [
+        3876.777099609375,
         3814.197998046875,
         3858.2451171875,
         3813.31494140625,
@@ -1537,17 +1538,17 @@
         3632.5849609375,
         3627.56396484375,
         3622.138916015625,
-        3616.0419921875,
-        3619.739990234375
+        3616.0419921875
       ],
-      "last": 3619.739990234375,
-      "chg_pct": 0.1022664574931532,
-      "rsi14": 48.16146152954082,
-      "ma20": 3610.0248779296876
+      "last": 3616.0419921875,
+      "chg_pct": -0.16832385420578108,
+      "rsi14": 47.490907403337694,
+      "ma20": 3605.7275268554686
     },
     "dax": {
       "live": true,
       "closes": [
+        25629.240234375,
         26001.310546875,
         26202.349609375,
         26126.30078125,
@@ -1646,13 +1647,12 @@
         25358.3203125,
         25141.76953125,
         24823.369140625,
-        25175.509765625,
-        25401.5390625
+        25175.509765625
       ],
-      "last": 25401.5390625,
-      "chg_pct": 0.8978141812390374,
-      "rsi14": 48.11765291904978,
-      "ma20": 25426.60947265625
+      "last": 25175.509765625,
+      "chg_pct": 1.4185851364700524,
+      "rsi14": 44.33964133576482,
+      "ma20": 25396.671484375
     },
     "ftse": {
       "live": true,
@@ -1756,12 +1756,12 @@
         10604.900390625,
         10496.599609375,
         10596.2998046875,
-        10664.2802734375
+        10684.83984375
       ],
-      "last": 10664.2802734375,
-      "chg_pct": 0.6415491256667482,
-      "rsi14": 46.76231120239324,
-      "ma20": 10734.259033203125
+      "last": 10684.83984375,
+      "chg_pct": 0.8355750657727938,
+      "rsi14": 47.78167632270297,
+      "ma20": 10735.28701171875
     },
     "krw": {
       "live": true,
@@ -1865,12 +1865,12 @@
         1323.239990234375,
         1340.8900146484375,
         1353.199951171875,
-        1344.2099609375
+        1344.02001953125
       ],
-      "last": 1344.2099609375,
-      "chg_pct": -0.6643504699057698,
-      "rsi14": 57.40305007871633,
-      "ma20": 1330.606494140625
+      "last": 1344.02001953125,
+      "chg_pct": -0.6783869325944886,
+      "rsi14": 57.27487153955619,
+      "ma20": 1330.5969970703125
     },
     "jpy": {
       "live": true,
@@ -1974,12 +1974,12 @@
         161.76199340820312,
         161.79299926757812,
         162.1439971923828,
-        161.70700073242188
+        161.7790069580078
       ],
-      "last": 161.70700073242188,
-      "chg_pct": -0.26951134024557444,
-      "rsi14": 65.30481925218879,
-      "ma20": 160.51844940185546
+      "last": 161.7790069580078,
+      "chg_pct": -0.22510252657823737,
+      "rsi14": 66.3400422464962,
+      "ma20": 160.52204971313478
     },
     "copper": {
       "live": true,
@@ -2083,12 +2083,12 @@
         5.243500232696533,
         5.222499847412109,
         5.411499977111816,
-        5.441999912261963
+        5.4664998054504395
       ],
-      "last": 5.441999912261963,
-      "chg_pct": 0.5636133286361884,
-      "rsi14": 42.25784673848533,
-      "ma20": 5.451775026321411
+      "last": 5.4664998054504395,
+      "chg_pct": 1.0163508929362897,
+      "rsi14": 43.4160312674464,
+      "ma20": 5.453000020980835
     },
     "natgas": {
       "live": true,
@@ -2192,12 +2192,12 @@
         3.8519999980926514,
         3.8970000743865967,
         3.6070001125335693,
-        3.5859999656677246
+        3.571000099182129
       ],
-      "last": 3.5859999656677246,
-      "chg_pct": -0.5822053288236287,
-      "rsi14": 51.9189496197203,
-      "ma20": 3.594949996471405
+      "last": 3.571000099182129,
+      "chg_pct": -0.9980596680978171,
+      "rsi14": 51.40224842350681,
+      "ma20": 3.594200003147125
     },
     "silver": {
       "live": true,
@@ -2301,12 +2301,12 @@
         42.9379997253418,
         41.38100051879883,
         43.321998596191406,
-        42.70500183105469
+        43.10499954223633
       ],
-      "last": 42.70500183105469,
-      "chg_pct": -1.4242112209268232,
-      "rsi14": 42.05641725332626,
-      "ma20": 43.20094947814941
+      "last": 43.10499954223633,
+      "chg_pct": -0.5008980679255995,
+      "rsi14": 43.06607719149054,
+      "ma20": 43.2209493637085
     },
     "qqq": {
       "live": true,
@@ -2410,12 +2410,12 @@
         626.530029296875,
         638.9400024414062,
         667.3900146484375,
-        667.8599853515625
+        677.9000244140625
       ],
-      "last": 667.8599853515625,
-      "chg_pct": 0.07041919909044002,
-      "rsi14": 53.43495548567454,
-      "ma20": 647.8379974365234
+      "last": 677.9000244140625,
+      "chg_pct": 1.5747927800749881,
+      "rsi14": 56.165300852606876,
+      "ma20": 648.3399993896485
     },
     "irx": {
       "live": true,
@@ -2628,12 +2628,12 @@
         4.672999858856201,
         4.724999904632568,
         4.804999828338623,
-        4.822000026702881
+        4.817999839782715
       ],
-      "last": 4.822000026702881,
-      "chg_pct": 0.35380226787928526,
-      "rsi14": 52.487722913874954,
-      "ma20": 4.779649996757508
+      "last": 4.817999839782715,
+      "chg_pct": 0.27055175668105447,
+      "rsi14": 52.17679554784801,
+      "ma20": 4.779449987411499
     },
     "tnx": {
       "live": true,
@@ -2737,12 +2737,12 @@
         4.839000225067139,
         4.894999980926514,
         4.9710001945495605,
-        4.9830002784729
+        4.979000091552734
       ],
-      "last": 4.9830002784729,
-      "chg_pct": 0.2414017995110381,
-      "rsi14": 51.75484791134207,
-      "ma20": 4.948650050163269
+      "last": 4.979000091552734,
+      "chg_pct": 0.16093133554782985,
+      "rsi14": 51.408825864983676,
+      "ma20": 4.948450040817261
     },
     "tyx": {
       "live": true,
@@ -2846,17 +2846,17 @@
         5.243000030517578,
         5.297999858856201,
         5.363999843597412,
-        5.376999855041504
+        5.372000217437744
       ],
-      "last": 5.376999855041504,
-      "chg_pct": 0.24235667082669465,
-      "rsi14": 54.2584206197783,
-      "ma20": 5.326250004768371
+      "last": 5.372000217437744,
+      "chg_pct": 0.14914940480248992,
+      "rsi14": 53.769402192837134,
+      "ma20": 5.326000022888183
     }
   },
   "bias": {
-    "score": 0.25,
-    "label": "중립/혼조",
+    "score": 0.375,
+    "label": "롱 유리",
     "used": [
       "ndx",
       "es",
@@ -2867,57 +2867,57 @@
   "sectors": {
     "xlk": {
       "name": "기술",
-      "chg_pct": -0.14502673469374583,
+      "chg_pct": 1.6860095582281693,
       "source": "yahoo"
     },
     "xlf": {
       "name": "금융",
-      "chg_pct": 1.1889409359699021,
+      "chg_pct": 1.216589580483151,
       "source": "yahoo"
     },
     "xle": {
       "name": "에너지",
-      "chg_pct": 1.5845975923273432,
+      "chg_pct": 2.317261274790089,
       "source": "yahoo"
     },
     "xlv": {
       "name": "헬스케어",
-      "chg_pct": -0.011250996691554742,
+      "chg_pct": 0.13497763231485352,
       "source": "yahoo"
     },
     "xly": {
       "name": "임의소비재",
-      "chg_pct": 1.6383489768106354,
+      "chg_pct": 2.0024250575346025,
       "source": "yahoo"
     },
     "xlp": {
       "name": "필수소비재",
-      "chg_pct": 1.2838047329118067,
+      "chg_pct": 1.2724412511895469,
       "source": "yahoo"
     },
     "xli": {
       "name": "산업재",
-      "chg_pct": 0.9349784802025977,
+      "chg_pct": 1.4299659903559305,
       "source": "yahoo"
     },
     "xlb": {
       "name": "소재",
-      "chg_pct": 0.5157829455412039,
+      "chg_pct": 1.0109301659357852,
       "source": "yahoo"
     },
     "xlu": {
       "name": "유틸리티",
-      "chg_pct": 0.2691897483228548,
+      "chg_pct": 0.5852059757873885,
       "source": "yahoo"
     },
     "xlre": {
       "name": "부동산",
-      "chg_pct": 0.7464416147671672,
+      "chg_pct": 0.20357420142879007,
       "source": "yahoo"
     },
     "xlc": {
       "name": "커뮤니케이션",
-      "chg_pct": 1.7413584510132394,
+      "chg_pct": 2.5827889185106945,
       "source": "yahoo"
     }
   },
@@ -2925,348 +2925,348 @@
     "AAPL": {
       "name": "AAPL",
       "market": "US",
-      "chg_pct": 2.047266828044459,
-      "vol_ratio": 0.46247221289637075,
-      "volume": 20216594
+      "chg_pct": 2.7469347116203613,
+      "vol_ratio": 3.2891339411848093,
+      "volume": 145365100
     },
     "MSFT": {
       "name": "MSFT",
       "market": "US",
-      "chg_pct": 1.9489975684606118,
-      "vol_ratio": 0.3627683326869163,
-      "volume": 10217377
+      "chg_pct": 2.94853855408108,
+      "vol_ratio": 2.1822871746877364,
+      "volume": 62141773
     },
     "NVDA": {
       "name": "NVDA",
       "market": "US",
-      "chg_pct": -1.6803385131846145,
-      "vol_ratio": 0.27505729339962676,
-      "volume": 91118967
+      "chg_pct": 2.504171329935723,
+      "vol_ratio": 1.135732716060932,
+      "volume": 375444553
     },
     "GOOGL": {
       "name": "GOOGL",
       "market": "US",
-      "chg_pct": -0.5805229787256775,
-      "vol_ratio": 0.2576904209157503,
-      "volume": 9646944
+      "chg_pct": 0.9181111329519508,
+      "vol_ratio": 1.5132933334580612,
+      "volume": 57428400
     },
     "AMZN": {
       "name": "AMZN",
       "market": "US",
-      "chg_pct": 1.8810488457713572,
-      "vol_ratio": 0.38595172367745484,
-      "volume": 16763157
+      "chg_pct": 1.9080339000037878,
+      "vol_ratio": 2.056010406134558,
+      "volume": 89533887
     },
     "META": {
       "name": "META",
       "market": "US",
-      "chg_pct": 1.1288728988378258,
-      "vol_ratio": 0.2821736903858994,
-      "volume": 4352896
+      "chg_pct": 1.2304680775633876,
+      "vol_ratio": 1.2525193450477858,
+      "volume": 19636729
     },
     "TSLA": {
       "name": "TSLA",
       "market": "US",
-      "chg_pct": 2.663355232547712,
-      "vol_ratio": 0.43185628159027173,
-      "volume": 15385061
+      "chg_pct": 4.600693521561992,
+      "vol_ratio": 1.5838959881714256,
+      "volume": 57128895
     },
     "AVGO": {
       "name": "AVGO",
       "market": "US",
-      "chg_pct": -1.2209227988789173,
-      "vol_ratio": 0.26561725749396076,
-      "volume": 8997968
+      "chg_pct": 0.5140727574227021,
+      "vol_ratio": 2.8906969985574027,
+      "volume": 99068580
     },
     "COST": {
       "name": "COST",
       "market": "US",
-      "chg_pct": 1.2572332225897713,
-      "vol_ratio": 0.2790011303388325,
-      "volume": 691123
+      "chg_pct": 2.0908117160922535,
+      "vol_ratio": 2.0584771549135663,
+      "volume": 5124548
     },
     "NFLX": {
       "name": "NFLX",
       "market": "US",
-      "chg_pct": 1.3062184548722509,
-      "vol_ratio": 0.2324461781299496,
-      "volume": 9377823
+      "chg_pct": 1.736109862777492,
+      "vol_ratio": 2.152200431597711,
+      "volume": 88282573
     },
     "AMD": {
       "name": "AMD",
       "market": "US",
-      "chg_pct": -2.661752853945365,
-      "vol_ratio": 0.25430885388567576,
-      "volume": 8715977
+      "chg_pct": 1.1159813599559163,
+      "vol_ratio": 1.015943066226159,
+      "volume": 34842057
     },
     "ADBE": {
       "name": "ADBE",
       "market": "US",
-      "chg_pct": 0.698542776201233,
-      "vol_ratio": 0.1794049762977859,
-      "volume": 988131
+      "chg_pct": 1.304025403528839,
+      "vol_ratio": 1.881659096813495,
+      "volume": 10502198
     },
     "PEP": {
       "name": "PEP",
       "market": "US",
-      "chg_pct": 1.7952641066368742,
-      "vol_ratio": 0.34357855198056964,
-      "volume": 3106063
+      "chg_pct": 2.1250046680914316,
+      "vol_ratio": 3.127404496033724,
+      "volume": 28295286
     },
     "CSCO": {
       "name": "CSCO",
       "market": "US",
-      "chg_pct": 3.6895025332611624,
-      "vol_ratio": 0.3180570727814496,
-      "volume": 8585984
+      "chg_pct": 4.591918179161725,
+      "vol_ratio": 2.9610075050400355,
+      "volume": 80802919
     },
     "INTC": {
       "name": "INTC",
       "market": "US",
-      "chg_pct": -4.301076038915771,
-      "vol_ratio": 0.3090908005576475,
-      "volume": 33471955
+      "chg_pct": 0.3584213755346452,
+      "vol_ratio": 1.3949954691685538,
+      "volume": 152990297
     },
     "QCOM": {
       "name": "QCOM",
       "market": "US",
-      "chg_pct": -1.6546627404262926,
-      "vol_ratio": 0.19080788396759557,
-      "volume": 2284670
+      "chg_pct": 0.4999771585883299,
+      "vol_ratio": 1.9656228988609428,
+      "volume": 23811487
     },
     "TXN": {
       "name": "TXN",
       "market": "US",
-      "chg_pct": -0.9247808017914388,
-      "vol_ratio": 0.1982169035410716,
-      "volume": 1590853
+      "chg_pct": 3.1009312645280582,
+      "vol_ratio": 3.535574740311498,
+      "volume": 28898851
     },
     "AMAT": {
       "name": "AMAT",
       "market": "US",
-      "chg_pct": -4.5166425786787565,
-      "vol_ratio": 0.24714693602774918,
-      "volume": 1949242
+      "chg_pct": 0.5175008125373912,
+      "vol_ratio": 1.9466165175183257,
+      "volume": 15658593
     },
     "INTU": {
       "name": "INTU",
       "market": "US",
-      "chg_pct": 1.0437252696181696,
-      "vol_ratio": 0.11963094935995038,
-      "volume": 484895
+      "chg_pct": 1.36487150642376,
+      "vol_ratio": 2.232840260296134,
+      "volume": 9233442
     },
     "BKNG": {
       "name": "BKNG",
       "market": "US",
-      "chg_pct": 1.4101587229029358,
-      "vol_ratio": 0.33520227408737285,
-      "volume": 2240492
+      "chg_pct": 3.3803348491226943,
+      "vol_ratio": 2.3663363249868015,
+      "volume": 16091158
     },
     "005930.KS": {
       "name": "삼성전자",
       "market": "KR",
-      "chg_pct": 2.8735632183908044,
-      "vol_ratio": 1.0000635884297082,
-      "volume": 17556721
+      "chg_pct": -0.5027932960893855,
+      "vol_ratio": 1.0884253281768805,
+      "volume": 19108020
     },
     "000660.KS": {
       "name": "SK하이닉스",
       "market": "KR",
-      "chg_pct": 4.081632653061225,
-      "vol_ratio": 0.6744424785757716,
-      "volume": 2481166
+      "chg_pct": 0.08169934640522876,
+      "vol_ratio": 1.0446514368201374,
+      "volume": 3786235
     },
     "373220.KS": {
       "name": "LG에너지솔루션",
       "market": "KR",
-      "chg_pct": -0.27816411682892905,
-      "vol_ratio": 0.2886346756186231,
-      "volume": 192031
+      "chg_pct": -1.6736401673640167,
+      "vol_ratio": 0.4513203019987571,
+      "volume": 290558
     },
     "207940.KS": {
       "name": "삼성바이오로직스",
       "market": "KR",
-      "chg_pct": 0.35714285714285715,
-      "vol_ratio": 0.6214496730435167,
-      "volume": 37444
+      "chg_pct": -1.99288256227758,
+      "vol_ratio": 1.9404920360775284,
+      "volume": 114908
     },
     "005380.KS": {
       "name": "현대차",
       "market": "KR",
-      "chg_pct": -0.37593984962406013,
-      "vol_ratio": 0.7401250149259299,
-      "volume": 347696
+      "chg_pct": 2.8301886792452833,
+      "vol_ratio": 1.3991208135294766,
+      "volume": 649515
     },
     "000270.KS": {
       "name": "기아",
       "market": "KR",
-      "chg_pct": -0.9365244536940687,
-      "vol_ratio": 0.6424010794473656,
-      "volume": 619832
+      "chg_pct": 1.1554621848739497,
+      "vol_ratio": 1.1114365580547354,
+      "volume": 1054958
     },
     "035420.KS": {
       "name": "NAVER",
       "market": "KR",
-      "chg_pct": 1.0155721056194988,
-      "vol_ratio": 1.1356819925545443,
-      "volume": 809256
+      "chg_pct": 1.1394101876675604,
+      "vol_ratio": 1.8136333444343833,
+      "volume": 1300316
     },
     "035720.KS": {
       "name": "카카오",
       "market": "KR",
-      "chg_pct": -1.864406779661017,
-      "vol_ratio": 1.5622353960142412,
-      "volume": 2154838
+      "chg_pct": 1.0362694300518136,
+      "vol_ratio": 1.461045399717989,
+      "volume": 2066766
     },
     "068270.KS": {
       "name": "셀트리온",
       "market": "KR",
-      "chg_pct": 0.4705882352941176,
-      "vol_ratio": 0.5433338559944226,
-      "volume": 275069
+      "chg_pct": -0.936768149882904,
+      "vol_ratio": 1.4418982703987324,
+      "volume": 714825
     },
     "005490.KS": {
       "name": "POSCO홀딩스",
       "market": "KR",
-      "chg_pct": -1.098901098901099,
-      "vol_ratio": 0.6801531992772919,
-      "volume": 153680
+      "chg_pct": 1.4814814814814816,
+      "vol_ratio": 1.10562933043673,
+      "volume": 246184
     },
     "051910.KS": {
       "name": "LG화학",
       "market": "KR",
-      "chg_pct": -0.7476635514018692,
-      "vol_ratio": 0.7947429396009027,
-      "volume": 171205
+      "chg_pct": 0.5649717514124294,
+      "vol_ratio": 0.9187721402732743,
+      "volume": 196077
     },
     "006400.KS": {
       "name": "삼성SDI",
       "market": "KR",
-      "chg_pct": -2.265705458290422,
-      "vol_ratio": 0.6796862969195575,
-      "volume": 366338
+      "chg_pct": -0.9483667017913594,
+      "vol_ratio": 0.6637576798646531,
+      "volume": 352544
     },
     "028260.KS": {
       "name": "삼성물산",
       "market": "KR",
-      "chg_pct": 4.085257548845471,
-      "vol_ratio": 0.6693301494620624,
-      "volume": 188522
+      "chg_pct": 0.8532423208191127,
+      "vol_ratio": 1.0771011384925027,
+      "volume": 298814
     },
     "105560.KS": {
       "name": "KB금융",
       "market": "KR",
-      "chg_pct": 1.1790714812085483,
-      "vol_ratio": 0.9303339252728424,
-      "volume": 893607
+      "chg_pct": 0.14566642388929352,
+      "vol_ratio": 1.1241254338383182,
+      "volume": 1076329
     },
     "055550.KS": {
       "name": "신한지주",
       "market": "KR",
-      "chg_pct": 1.2345679012345678,
-      "vol_ratio": 0.7811258301287861,
-      "volume": 819618
+      "chg_pct": 0.7317073170731708,
+      "vol_ratio": 0.9256152805589037,
+      "volume": 961565
     }
   },
   "heatmap": {
     "AAPL": {
       "name": "AAPL",
-      "chg_pct": 2.053356789587651,
+      "chg_pct": 2.7469347116203613,
       "source": "yahoo"
     },
     "MSFT": {
       "name": "MSFT",
-      "chg_pct": 1.9501371136959025,
+      "chg_pct": 2.94853855408108,
       "source": "yahoo"
     },
     "NVDA": {
       "name": "NVDA",
-      "chg_pct": -1.7057458304698416,
+      "chg_pct": 2.504171329935723,
       "source": "yahoo"
     },
     "GOOGL": {
       "name": "GOOGL",
-      "chg_pct": -0.5608771252163688,
+      "chg_pct": 0.9181111329519508,
       "source": "yahoo"
     },
     "AMZN": {
       "name": "AMZN",
-      "chg_pct": 1.877190477075526,
+      "chg_pct": 1.9080339000037878,
       "source": "yahoo"
     },
     "META": {
       "name": "META",
-      "chg_pct": 1.148766995295055,
+      "chg_pct": 1.2304680775633876,
       "source": "yahoo"
     },
     "TSLA": {
       "name": "TSLA",
-      "chg_pct": 2.646068728381218,
+      "chg_pct": 4.600693521561992,
       "source": "yahoo"
     },
     "AVGO": {
       "name": "AVGO",
-      "chg_pct": -1.2337714801633775,
+      "chg_pct": 0.5140727574227021,
       "source": "yahoo"
     },
     "COST": {
       "name": "COST",
-      "chg_pct": 1.2572332225897713,
+      "chg_pct": 2.0908117160922535,
       "source": "yahoo"
     },
     "NFLX": {
       "name": "NFLX",
-      "chg_pct": 1.3227500712890479,
+      "chg_pct": 1.736109862777492,
       "source": "yahoo"
     },
     "AMD": {
       "name": "AMD",
-      "chg_pct": -2.672619754629474,
+      "chg_pct": 1.1159813599559163,
       "source": "yahoo"
     },
     "ADBE": {
       "name": "ADBE",
-      "chg_pct": 0.6816522122078906,
+      "chg_pct": 1.304025403528839,
       "source": "yahoo"
     },
     "PEP": {
       "name": "PEP",
-      "chg_pct": 1.8025876991821503,
+      "chg_pct": 2.1250046680914316,
       "source": "yahoo"
     },
     "CSCO": {
       "name": "CSCO",
-      "chg_pct": 3.6775241036954247,
+      "chg_pct": 4.591918179161725,
       "source": "yahoo"
     },
     "INTC": {
       "name": "INTC",
-      "chg_pct": -4.372760314022701,
+      "chg_pct": 0.3584213755346452,
       "source": "yahoo"
     },
     "QCOM": {
       "name": "QCOM",
-      "chg_pct": -1.6725180944395648,
+      "chg_pct": 0.4999771585883299,
       "source": "yahoo"
     },
     "TXN": {
       "name": "TXN",
-      "chg_pct": -0.9282220027873729,
+      "chg_pct": 3.1009312645280582,
       "source": "yahoo"
     },
     "AMAT": {
       "name": "AMAT",
-      "chg_pct": -4.522772820526143,
+      "chg_pct": 0.5175008125373912,
       "source": "yahoo"
     },
     "INTU": {
       "name": "INTU",
-      "chg_pct": 1.0437252696181696,
+      "chg_pct": 1.36487150642376,
       "source": "yahoo"
     },
     "BKNG": {
       "name": "BKNG",
-      "chg_pct": 1.4101587229029358,
+      "chg_pct": 3.3803348491226943,
       "source": "yahoo"
     }
   },
@@ -3320,7 +3320,7 @@
       "form4_count_30d": 11
     },
     "TXN": {
-      "form4_count_30d": 0
+      "form4_count_30d": 2
     },
     "AMAT": {
       "form4_count_30d": 8
@@ -3333,12 +3333,6 @@
     }
   },
   "macro": {
-    "cpi_yoy": {
-      "date": "2026-11-01",
-      "value": 337.196,
-      "prev": 337.476,
-      "label": "미국 CPI(전월비 지수)"
-    },
     "unemployment": {
       "date": "2026-11-01",
       "value": 4.0,
@@ -3357,24 +3351,6 @@
       "prev": 130.929,
       "label": "근원 PCE 물가지수"
     },
-    "retail_sales": {
-      "date": "2026-11-01",
-      "value": 654679.0,
-      "prev": 655392.0,
-      "label": "소매판매(십억$)"
-    },
-    "industrial_prod": {
-      "date": "2026-11-01",
-      "value": 102.2902,
-      "prev": 102.4152,
-      "label": "산업생산지수"
-    },
-    "housing_starts": {
-      "date": "2026-11-01",
-      "value": 1191.0,
-      "prev": 1282.0,
-      "label": "신규주택착공(천호)"
-    },
     "nonfarm_payrolls": {
       "date": "2026-11-01",
       "value": 159209.0,
@@ -3388,140 +3364,128 @@
       "label": "신규실업수당청구(명)"
     },
     "consumer_sentiment": {
-      "date": "2026-10-01",
-      "value": 48.0,
-      "prev": 48.1,
+      "date": "2026-11-01",
+      "value": 51.5,
+      "prev": 48.0,
       "label": "미시간대 소비자심리지수"
     },
-    "ppi": {
-      "date": "2026-11-01",
-      "value": 290.869,
-      "prev": 295.362,
-      "label": "생산자물가지수(PPI)"
-    },
     "yield_2s10s": {
-      "date": "2026-12-17",
-      "value": 0.18,
-      "prev": 0.19,
+      "date": "2026-12-18",
+      "value": 0.17,
+      "prev": 0.18,
       "label": "장단기금리차(10Y-2Y,%p)"
     }
   },
   "short_vol": {
     "AAPL": {
-      "short_vol_pct": 28.0,
-      "date": "2026-12-17"
+      "short_vol_pct": 58.4,
+      "date": "2026-12-18"
     },
     "MSFT": {
-      "short_vol_pct": 37.3,
-      "date": "2026-12-17"
+      "short_vol_pct": 43.5,
+      "date": "2026-12-18"
     },
     "NVDA": {
-      "short_vol_pct": 33.5,
-      "date": "2026-12-17"
+      "short_vol_pct": 36.2,
+      "date": "2026-12-18"
     },
     "GOOGL": {
-      "short_vol_pct": 44.9,
-      "date": "2026-12-17"
+      "short_vol_pct": 38.1,
+      "date": "2026-12-18"
     },
     "AMZN": {
-      "short_vol_pct": 37.8,
-      "date": "2026-12-17"
+      "short_vol_pct": 41.7,
+      "date": "2026-12-18"
     },
     "META": {
-      "short_vol_pct": 48.9,
-      "date": "2026-12-17"
+      "short_vol_pct": 55.2,
+      "date": "2026-12-18"
     },
     "TSLA": {
-      "short_vol_pct": 35.2,
-      "date": "2026-12-17"
+      "short_vol_pct": 49.7,
+      "date": "2026-12-18"
     },
     "AVGO": {
-      "short_vol_pct": 30.2,
-      "date": "2026-12-17"
+      "short_vol_pct": 37.8,
+      "date": "2026-12-18"
     },
     "COST": {
-      "short_vol_pct": 56.5,
-      "date": "2026-12-17"
+      "short_vol_pct": 55.7,
+      "date": "2026-12-18"
     },
     "NFLX": {
-      "short_vol_pct": 36.2,
-      "date": "2026-12-17"
+      "short_vol_pct": 45.1,
+      "date": "2026-12-18"
     },
     "AMD": {
-      "short_vol_pct": 48.6,
-      "date": "2026-12-17"
+      "short_vol_pct": 54.5,
+      "date": "2026-12-18"
     },
     "ADBE": {
-      "short_vol_pct": 40.7,
-      "date": "2026-12-17"
+      "short_vol_pct": 39.7,
+      "date": "2026-12-18"
     },
     "PEP": {
-      "short_vol_pct": 45.8,
-      "date": "2026-12-17"
+      "short_vol_pct": 51.4,
+      "date": "2026-12-18"
     },
     "CSCO": {
-      "short_vol_pct": 46.8,
-      "date": "2026-12-17"
+      "short_vol_pct": 56.6,
+      "date": "2026-12-18"
     },
     "INTC": {
-      "short_vol_pct": 36.8,
-      "date": "2026-12-17"
+      "short_vol_pct": 36.0,
+      "date": "2026-12-18"
     },
     "QCOM": {
-      "short_vol_pct": 48.9,
-      "date": "2026-12-17"
+      "short_vol_pct": 49.7,
+      "date": "2026-12-18"
     },
     "TXN": {
-      "short_vol_pct": 50.5,
-      "date": "2026-12-17"
+      "short_vol_pct": 43.8,
+      "date": "2026-12-18"
     },
     "AMAT": {
-      "short_vol_pct": 34.7,
-      "date": "2026-12-17"
+      "short_vol_pct": 39.6,
+      "date": "2026-12-18"
     },
     "INTU": {
-      "short_vol_pct": 40.9,
-      "date": "2026-12-17"
+      "short_vol_pct": 53.1,
+      "date": "2026-12-18"
     },
     "BKNG": {
-      "short_vol_pct": 31.4,
-      "date": "2026-12-17"
+      "short_vol_pct": 34.8,
+      "date": "2026-12-18"
     }
   },
   "price_alerts": {
     "vix": {
       "name": "VIX",
-      "chg_pct": -6.133464433140736,
+      "chg_pct": -14.671245801001762,
       "category": "other",
+      "threshold": 3.0
+    },
+    "TSLA": {
+      "name": "TSLA",
+      "chg_pct": 4.600693521561992,
+      "category": "stock",
       "threshold": 3.0
     },
     "CSCO": {
       "name": "CSCO",
-      "chg_pct": 3.6895025332611624,
+      "chg_pct": 4.591918179161725,
       "category": "stock",
       "threshold": 3.0
     },
-    "INTC": {
-      "name": "INTC",
-      "chg_pct": -4.301076038915771,
+    "TXN": {
+      "name": "TXN",
+      "chg_pct": 3.1009312645280582,
       "category": "stock",
       "threshold": 3.0
     },
-    "AMAT": {
-      "name": "AMAT",
-      "chg_pct": -4.5166425786787565,
-      "category": "stock",
-      "threshold": 3.0
-    },
-    "000660.KS": {
-      "name": "SK하이닉스",
-      "chg_pct": 4.081632653061225,
-      "category": "stock",
-      "threshold": 3.0
-    },
-    "028260.KS": {
-      "name": "삼성물산",
-      "chg_pct": 4.085257548845471,
+    "BKNG": {
+      "name": "BKNG",
+      "chg_pct": 3.3803348491226943,
       "category": "stock",
       "threshold": 3.0
     }
