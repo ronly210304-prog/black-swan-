@@ -1,13 +1,22 @@
 {
-  "updated_at": "2026-12-18T23:40:30.349934+00:00",
+  "updated_at": "2026-12-19T02:39:45.767942+00:00",
   "news": [
+    {
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "description": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "pubDate": "Fri, 18 Dec 2026 23:35:23 GMT",
+      "tag": "ndx",
+      "title_ko": "마두로 습격 사건과 관련한 Polymarket 베팅 사건에서 전자 통신 사기로 유죄 판결을 받은 미국 군인",
+      "desc_ko": "개넌 켄 반 다이크는 자신이 체결한 것으로 기소된 거래와 관련된 다른 4건의 혐의에 대해서는 무죄 판결을 받았습니다."
+    },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
       "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
       "tag": "ndx",
-      "title_ko": "상원 청문회 후 루트닉 상무부 장관 후보자의 사퇴 가능성에 대한 예측 시장 배당률 하락",
+      "title_ko": "상원 청문회 후 루트닉 상무부 장관 후보자의 사임 가능성에 대한 예측 시장 배당률 하락",
       "desc_ko": "의원들이 하워드 러트닉 상무부 장관에게 미국 반도체 수출 통제에 대해 질문했습니다. 도널드 트럼프 대통령은 러트닉 장관이 자신을 잘 변호했다고 말했다."
     },
     {
@@ -16,8 +25,8 @@
       "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "pubDate": "Fri, 18 Dec 2026 17:11:02 GMT",
       "tag": "ndx",
-      "title_ko": "연준은 금리 신호 방식에 대해 재고하고 있습니다. '점도표'를 대체할 수 있는 것은 무엇일까요?",
-      "desc_ko": "미 연준의 유명한 '점도표'의 미래는 불확실합니다."
+      "title_ko": "연준은 금리 신호 전달 방식을 재고하고 있습니다. '점도표'를 대체할 수 있는 것은 무엇일까요?",
+      "desc_ko": "연준의 유명한 '점도표'의 미래는 불확실합니다."
     },
     {
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -26,7 +35,7 @@
       "pubDate": "Fri, 18 Dec 2026 19:54:20 GMT",
       "tag": "ndx",
       "title_ko": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다.",
-      "desc_ko": "윌리엄스 총재는 CNBC와의 생방송 인터뷰에서 AI가 경제에서 수요를 창출하고 있으며, 이는 가격 상승을 유발하고 있다고 밝혔습니다."
+      "desc_ko": "윌리엄스 총재는 CNBC와의 생방송 인터뷰에서 AI가 경제에서 수요를 창출하고 있으며, 이는 가격을 상승시키고 있다고 밝혔습니다."
     },
     {
       "title": "JPMorgan&apos;s bankers for the ultra rich are getting a small army of AI agents",
@@ -35,7 +44,7 @@
       "pubDate": "Thu, 17 Dec 2026 14:30:01 GMT",
       "tag": "ndx",
       "title_ko": "JPMorgan의 초부유층 고객 담당 뱅커들이 소규모 AI 에이전트 군단을 보유하게 됩니다.",
-      "desc_ko": "JPMorgan은 약 11,000명의 자산 관리사 각자에게 최고의 뱅커들의 행동을 모방하도록 설계된 시스템에서 나온 25명 이상의 AI 에이전트를 제공하고 있습니다."
+      "desc_ko": "JPMorgan은 약 11,000명의 자산 관리사 각자에게 최고의 은행가들의 행동을 모방하도록 설계된 시스템에서 나온 25명 이상의 AI 에이전트를 제공하고 있습니다."
     },
     {
       "title": "Chicago Fed&apos;s Goolsbee warns AI is posing &apos;dangerous&apos; inflation threat",
@@ -53,7 +62,7 @@
       "pubDate": "Thu, 17 Dec 2026 13:51:23 GMT",
       "tag": "ndx",
       "title_ko": "떠오르는 사이버 보안 기업들이 AI 기반 사이버 공격에 맞서는 싸움에서 우위를 점할 수 있는 이유",
-      "desc_ko": "Threat Point의 줄피카르 람잔(Zulfikar Ramzan)은 소규모 기업들이 단순히 인프라뿐만 아니라 비즈니스 소프트웨어를 겨냥한 침해를 방지하기 위한 솔루션을 개발하고 있다고 말합니다."
+      "desc_ko": "Threat Point의 줄피카르 람잔(Zulfikar Ramzan)은 인프라뿐만 아니라 비즈니스 소프트웨어를 겨냥한 침해를 방지하기 위한 솔루션을 소규모 기업들이 개발하고 있다고 말합니다."
     },
     {
       "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
@@ -71,7 +80,7 @@
       "pubDate": "Wed, 16 Dec 2026 22:11:21 GMT",
       "tag": "ndx",
       "title_ko": "찰스 슈왑의 Thinkorswim 거래 플랫폼이 서비스 중단을 겪고 있습니다.",
-      "desc_ko": "온라인 거래 플랫폼의 데스크톱 버전 사용자들이 수요일 아침에 문제를 보고했습니다. 이 회사는 오후에 문제에 대해 인지하고 있다고 확인했습니다."
+      "desc_ko": "온라인 거래 플랫폼의 데스크톱 버전 사용자들이 수요일 아침에 문제를 신고했습니다. 이 회사는 오후에 문제에 대해 인지하고 있다고 확인했습니다."
     },
     {
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
@@ -80,7 +89,7 @@
       "pubDate": "Wed, 16 Dec 2026 23:48:39 GMT",
       "tag": "ndx",
       "title_ko": "피로, 트럼프의 은행 계좌를 폐쇄한 JP모건 체이스와 캐피털 원을 비난하면서도 법 위반은 없었다고 말해",
-      "desc_ko": "미국 연방 검사인 자니n 피로는 JP모건 체이스와 캐피털 원이 정치적, 종교적 신념을 이유로 트럼프 전 대통령과 다른 고객들의 은행 계좌를 폐쇄했다고 비난했습니다."
+      "desc_ko": "미국 검찰총장인 지닌 피로(Jeanine Pirro)는 JP모건 체이스와 캐피털 원(Capital One)이 정치적, 종교적 신념을 이유로 트럼프 전 대통령과 다른 고객들의 계좌를 폐쇄했다고 비난했습니다."
     },
     {
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -89,7 +98,7 @@
       "pubDate": "Wed, 16 Dec 2026 22:44:02 GMT",
       "tag": "ndx",
       "title_ko": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장으로 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항",
-      "desc_ko": "투자자들이 국채 수익률 곡선의 평탄화와 사이버 보안 위험을 저울질하면서 두 개의 은행 ETF가 화요일 장 마감까지 12거래일 연속 하락했습니다."
+      "desc_ko": "투자자들이 국채 수익률 곡선의 완화와 사이버 보안 위험을 저울질하면서 두 개의 은행 ETF가 화요일 장 마감까지 12거래일 연속 하락했습니다."
     },
     {
       "title": "Prediction markets see a lower likelihood of the S&amp;P 500 ending the year in positive territory",
@@ -97,7 +106,7 @@
       "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
       "pubDate": "Tue, 15 Dec 2026 19:25:23 GMT",
       "tag": "ndx",
-      "title_ko": "S&amp;P 500 지수가 연말에 상승세를 보일 가능성이 낮다고 예측 시장이 전망합니다.",
+      "title_ko": "예측 시장은 S&amp;P 500 지수가 연말에 상승세를 보일 가능성이 낮다고 보고 있습니다.",
       "desc_ko": "S&P 500 지수가 연말에 상승세를 보일 확률은 70%이지만, 이는 이달 초 90%를 넘던 확률보다 낮은 수치입니다."
     },
     {
@@ -124,17 +133,26 @@
       "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
       "pubDate": "Tue, 15 Dec 2026 00:06:26 GMT",
       "tag": "ndx",
-      "title_ko": "24개 주 연합이 연방 규제 기관의 예측 시장 규제를 중단시키고자 노력하고 있습니다.",
+      "title_ko": "24개 주 연합이 연방 규제 기관의 예측 시장 규제 중단을 모색하다",
       "desc_ko": "이는 상품선물거래위원회(CFTC)가 이달 초 예측 시장과 관련된 규정을 확정지은 데 따른 것입니다."
     },
     {
-      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&amp;A chief says",
-      "description": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-      "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "pubDate": "Mon, 14 Dec 2026 14:35:08 GMT",
-      "tag": "ndx",
-      "title_ko": "JP모건 체이스 M&amp;A 책임자, 내년 AI 인프라 지출이 한계에 도달할 수 있다고 밝혀",
-      "desc_ko": "JP모건의 글로벌 M&A 책임자인 찰리 부카에르트(Charlie Bouckaert)는 AI 인프라 지출이 제약이 가해지기 전에 2027년에 \"최대 속도\"에 도달할 것으로 예상된다고 밝혔습니다."
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "description": "&#x201c;I cannot get my head around spending.&#x201d;",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "pubDate": "Sat, 19 Dec 2026 00:15:00 GMT",
+      "tag": "general",
+      "title_ko": "저는 45세에 5백만 달러를 가지고 빚 없이 은퇴했습니다. 왜 비즈니스석 여행에만 돈을 펑펑 쓰는 것을 정당화할 수 있을까요?",
+      "desc_ko": "\"지출에 대해 도저히 이해할 수가 없어요.\""
+    },
+    {
+      "title": "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "description": "&#x201c;He&#x2019;s promised to pay me back in full by the end of March.&#x201d;",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "pubDate": "Fri, 18 Dec 2026 23:45:00 GMT",
+      "tag": "general",
+      "title_ko": "'아내는 제가 동생에게 돈을 주는 것이 어리석은 짓이라고 생각합니다': 동생이 자녀들에게 크리스마스 선물을 사기 위해 2,000달러가 필요합니다. 돈을 빌려줘야 할까요?",
+      "desc_ko": "\"그는 3월 말까지 전액을 상환하겠다고 약속했습니다.\""
     },
     {
       "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
@@ -142,7 +160,7 @@
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "pubDate": "Fri, 18 Dec 2026 23:32:00 GMT",
       "tag": "general",
-      "title_ko": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 저축을 탕진할 수 있을까요?",
+      "title_ko": "‘이 때문에 밤에 잠을 이루지 못합니다’: 악의적인 AI 에이전트가 내 은행 계좌와 평생 모은 돈을 탕진할 수 있을까요?",
       "desc_ko": "\"저는 개인적으로 사기를 당한 것이 아니라 은행과 다른 기관이 사이버 공격을 받은 것을 말하는 겁니다.\""
     },
     {
@@ -160,8 +178,8 @@
       "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
       "pubDate": "Fri, 18 Dec 2026 22:01:00 GMT",
       "tag": "general",
-      "title_ko": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유",
-      "desc_ko": "한 분석가는 \"AI 지출이 가속화되든, 정체되든, 둔화되든 수요는 유지된다\"며 \"성능이 뛰어난 모델이 공격자들의 손에 있기 때문\"이라고 말합니다."
+      "title_ko": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 '반(反) AI 거래'인 이유",
+      "desc_ko": "한 분석가는 \"AI 지출이 가속화되든, 정체되든, 둔화되든 수요는 유지된다\"라며 \"성능이 뛰어난 모델이 공격자들의 손에 있기 때문\"이라고 말합니다."
     },
     {
       "title": "How Nvidia&#x2019;s stock faded from the market&#x2019;s hottest AI trade to one of its biggest laggards",
@@ -169,8 +187,8 @@
       "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
       "pubDate": "Fri, 18 Dec 2026 21:47:00 GMT",
       "tag": "general",
-      "title_ko": "Nvidia 주가가 시장에서 가장 인기 있는 AI 거래에서 가장 부진한 종목 중 하나로 추락한 이유",
-      "desc_ko": "Nvidia의 주가 성과는 올해 주요 반도체 지수에서 뒤에서 두 번째로 낮은 수준입니다."
+      "title_ko": "Nvidia 주가가 시장에서 가장 인기 있는 AI 거래에서 가장 부진한 주식 중 하나로 전락한 이유",
+      "desc_ko": "Nvidia의 주가 성과는 올해 주요 반도체 지수에서 두 번째로 낮은 순위를 기록했습니다."
     },
     {
       "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
@@ -188,7 +206,7 @@
       "pubDate": "Fri, 18 Dec 2026 20:47:00 GMT",
       "tag": "general",
       "title_ko": "Perella Weinberg의 주가 폭락으로 월스트리트의 '러닝 온 더 레인메이커' 리스크 증가 노출",
-      "desc_ko": "은행에 대한 대규모 인출 사태에 대해 들어보셨을 겁니다. 하지만 2026년 월스트리트 기업들에 대한 가장 큰 위협 중 하나는 '레인메이커'에 대한 뱅크런이었습니다."
+      "desc_ko": "은행에 대한 뱅크런(대량 인출 사태)에 대해 들어보셨을 겁니다. 하지만 2026년 월스트리트 기업들에 대한 가장 큰 위협 중 하나는 '레인메이커'에 대한 쏠림 현상이었습니다."
     },
     {
       "title": "Warren Buffett&#x2019;s will is full of information &#x2014; but is it too much information?",
@@ -196,7 +214,7 @@
       "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
       "pubDate": "Fri, 18 Dec 2026 18:37:00 GMT",
       "tag": "general",
-      "title_ko": "워런 버핏의 유언장은 정보로 가득 차 있습니다. 하지만 정보가 너무 많은 것일까요?",
+      "title_ko": "워런 버핏의 유언장에는 정보가 가득합니다. 하지만 정보가 너무 많은 것일까요?",
       "desc_ko": "본인을 위해 계획을 세울 때는 상속인을 보호하기 위해 신탁을 선택할 수도 있습니다."
     },
     {
@@ -206,25 +224,7 @@
       "pubDate": "Fri, 18 Dec 2026 18:25:00 GMT",
       "tag": "general",
       "title_ko": "이 앱은 낯선 사람들에게 사용자의 충동 구매에 대한 거부권을 부여합니다. 1백만 명 이상의 사용자가 가입했습니다.",
-      "desc_ko": "중국에서 새롭게 등장한 앱들이 소비자들이 바지 한 벌이나 테이크아웃 커피와 같은 물건을 구매하려는 유혹을 이겨내는 데 도움을 주고 있습니다. 이제 그들은 이를 통해 수익을 창출하는 방법을 모색하고 있습니다."
-    },
-    {
-      "title": "My best friend paused paying off her $61,000 in student loans for years. Here&#x2019;s what experts say she should do.",
-      "description": "We know it&#x2019;s scary, but recent changes to federal loans mean now is the time to check on your repayment plan &#x2014; no matter how long it&#x2019;s been",
-      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 18:24:00 GMT",
-      "tag": "general",
-      "title_ko": "제 가장 친한 친구는 61,000달러의 학자금 대출 상환을 수년간 중단했습니다. 전문가들이 그녀가 해야 할 일에 대해 말하는 내용입니다.",
-      "desc_ko": "걱정되는 일이겠지만, 최근 연방 대출에 대한 변경 사항으로 인해 얼마나 오랜 시간이 지났는지에 관계없이 지금이 상환 계획을 확인할 때입니다."
-    },
-    {
-      "title": "Are you wealthy for your age? Here&#x2019;s the net worth that puts you in the top 10% for your age group.",
-      "description": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 18:18:00 GMT",
-      "tag": "general",
-      "title_ko": "본인의 연령대에 비해 부유하신가요? 다음은 귀하의 연령대에서 상위 10%에 해당하는 순자산입니다.",
-      "desc_ko": "현재 많은 젊은 미국인들에게 경제 상황이 어렵지만, 시간이 지남에 따라 여전히 순자산 사다리를 올라갈 수 있습니다."
+      "desc_ko": "중국에서 새롭게 등장한 앱들이 소비자들이 바지 한 벌이나 테이크아웃 커피와 같은 물건을 구매하려는 유혹을 이겨낼 수 있도록 돕고 있습니다. 이제 그들은 이를 통해 수익을 창출하는 방법을 모색하고 있습니다."
     }
   ],
   "assets": {
@@ -1112,7 +1112,6 @@
     "hsi": {
       "live": true,
       "closes": [
-        25807.919921875,
         25858.880859375,
         25884.4296875,
         26009.400390625,
@@ -1211,17 +1210,17 @@
         22332.369140625,
         22126.359375,
         21956.810546875,
-        21872.669921875
+        21872.669921875,
+        22006.640625
       ],
-      "last": 21872.669921875,
-      "chg_pct": -0.3832096871281485,
-      "rsi14": 33.513136902102886,
-      "ma20": 22368.2818359375
+      "last": 22006.640625,
+      "chg_pct": 0.612502742479623,
+      "rsi14": 37.04589976226683,
+      "ma20": 22348.073828125
     },
     "n225": {
       "live": true,
       "closes": [
-        66115.6015625,
         66422.6015625,
         64611.1484375,
         64931.19140625,
@@ -1320,17 +1319,17 @@
         58683.55859375,
         58198.2109375,
         58033.109375,
-        59765.9609375
+        59765.9609375,
+        60482.3515625
       ],
-      "last": 59765.9609375,
-      "chg_pct": 2.985970562601791,
-      "rsi14": 49.82796806424368,
-      "ma20": 59070.5751953125
+      "last": 60482.3515625,
+      "chg_pct": 1.1986599291010522,
+      "rsi14": 52.495026938064704,
+      "ma20": 59122.4822265625
     },
     "kospi": {
       "live": true,
       "closes": [
-        6690.6201171875,
         6755.75,
         6023.66015625,
         5663.240234375,
@@ -1429,17 +1428,17 @@
         5131.240234375,
         5010.0400390625,
         5039.68994140625,
-        5153.66015625
+        5153.66015625,
+        5150.47998046875
       ],
-      "last": 5153.66015625,
-      "chg_pct": 2.2614529101754286,
-      "rsi14": 47.78662426904027,
-      "ma20": 5104.331469726562
+      "last": 5150.47998046875,
+      "chg_pct": -0.06170713017220013,
+      "rsi14": 47.70051596267193,
+      "ma20": 5118.357470703125
     },
     "sse": {
       "live": true,
       "closes": [
-        3876.777099609375,
         3814.197998046875,
         3858.2451171875,
         3813.31494140625,
@@ -1538,17 +1537,17 @@
         3632.5849609375,
         3627.56396484375,
         3622.138916015625,
-        3616.0419921875
+        3616.0419921875,
+        3619.739990234375
       ],
-      "last": 3616.0419921875,
-      "chg_pct": -0.16832385420578108,
-      "rsi14": 47.490907403337694,
-      "ma20": 3605.7275268554686
+      "last": 3619.739990234375,
+      "chg_pct": 0.1022664574931532,
+      "rsi14": 48.16146152954082,
+      "ma20": 3610.0248779296876
     },
     "dax": {
       "live": true,
       "closes": [
-        25629.240234375,
         26001.310546875,
         26202.349609375,
         26126.30078125,
@@ -1647,12 +1646,13 @@
         25358.3203125,
         25141.76953125,
         24823.369140625,
-        25175.509765625
+        25175.509765625,
+        25464.880859375
       ],
-      "last": 25175.509765625,
-      "chg_pct": 1.4185851364700524,
-      "rsi14": 44.33964133576482,
-      "ma20": 25396.671484375
+      "last": 25464.880859375,
+      "chg_pct": 1.1494150324817312,
+      "rsi14": 49.08610744152857,
+      "ma20": 25429.7765625
     },
     "ftse": {
       "live": true,
@@ -1756,17 +1756,16 @@
         10604.900390625,
         10496.599609375,
         10596.2998046875,
-        10684.83984375
+        10684.7998046875
       ],
-      "last": 10684.83984375,
-      "chg_pct": 0.8355750657727938,
-      "rsi14": 47.78167632270297,
-      "ma20": 10735.28701171875
+      "last": 10684.7998046875,
+      "chg_pct": 0.8351972068669682,
+      "rsi14": 47.77972908234139,
+      "ma20": 10735.285009765625
     },
     "krw": {
       "live": true,
       "closes": [
-        1435.699951171875,
         1428.5,
         1428.4300537109375,
         1421.1600341796875,
@@ -1865,12 +1864,13 @@
         1323.239990234375,
         1340.8900146484375,
         1353.199951171875,
+        1338.800048828125,
         1344.02001953125
       ],
       "last": 1344.02001953125,
-      "chg_pct": -0.6783869325944886,
-      "rsi14": 57.27487153955619,
-      "ma20": 1330.5969970703125
+      "chg_pct": 0.3898992017287519,
+      "rsi14": 56.66068277613434,
+      "ma20": 1330.3214965820312
     },
     "jpy": {
       "live": true,
@@ -1974,12 +1974,12 @@
         161.76199340820312,
         161.79299926757812,
         162.1439971923828,
-        161.7790069580078
+        161.49600219726562
       ],
-      "last": 161.7790069580078,
-      "chg_pct": -0.22510252657823737,
-      "rsi14": 66.3400422464962,
-      "ma20": 160.52204971313478
+      "last": 161.49600219726562,
+      "chg_pct": -0.3996416804430605,
+      "rsi14": 62.44834582647304,
+      "ma20": 160.50789947509764
     },
     "copper": {
       "live": true,
@@ -2926,141 +2926,141 @@
       "name": "AAPL",
       "market": "US",
       "chg_pct": 2.7469347116203613,
-      "vol_ratio": 3.2891339411848093,
-      "volume": 145365100
+      "vol_ratio": 3.3057690982724393,
+      "volume": 146100300
     },
     "MSFT": {
       "name": "MSFT",
       "market": "US",
       "chg_pct": 2.94853855408108,
-      "vol_ratio": 2.1822871746877364,
-      "volume": 62141773
+      "vol_ratio": 2.200152587177936,
+      "volume": 62650500
     },
     "NVDA": {
       "name": "NVDA",
       "market": "US",
       "chg_pct": 2.504171329935723,
-      "vol_ratio": 1.135732716060932,
-      "volume": 375444553
+      "vol_ratio": 1.141047843809121,
+      "volume": 377201600
     },
     "GOOGL": {
       "name": "GOOGL",
       "market": "US",
       "chg_pct": 0.9181111329519508,
-      "vol_ratio": 1.5132933334580612,
-      "volume": 57428400
+      "vol_ratio": 1.5624853011064634,
+      "volume": 59295200
     },
     "AMZN": {
       "name": "AMZN",
       "market": "US",
       "chg_pct": 1.9080339000037878,
-      "vol_ratio": 2.056010406134558,
-      "volume": 89533887
+      "vol_ratio": 2.0577490407576664,
+      "volume": 89609600
     },
     "META": {
       "name": "META",
       "market": "US",
       "chg_pct": 1.2304680775633876,
-      "vol_ratio": 1.2525193450477858,
-      "volume": 19636729
+      "vol_ratio": 1.2540547022426956,
+      "volume": 19660800
     },
     "TSLA": {
       "name": "TSLA",
       "market": "US",
       "chg_pct": 4.600693521561992,
-      "vol_ratio": 1.5838959881714256,
-      "volume": 57128895
+      "vol_ratio": 1.5862250229354682,
+      "volume": 57212900
     },
     "AVGO": {
       "name": "AVGO",
       "market": "US",
       "chg_pct": 0.5140727574227021,
-      "vol_ratio": 2.8906969985574027,
-      "volume": 99068580
+      "vol_ratio": 2.9261993632030325,
+      "volume": 100285300
     },
     "COST": {
       "name": "COST",
       "market": "US",
       "chg_pct": 2.0908117160922535,
-      "vol_ratio": 2.0584771549135663,
-      "volume": 5124548
+      "vol_ratio": 2.1170242038011877,
+      "volume": 5270300
     },
     "NFLX": {
       "name": "NFLX",
       "market": "US",
       "chg_pct": 1.736109862777492,
-      "vol_ratio": 2.152200431597711,
-      "volume": 88282573
+      "vol_ratio": 2.170592262055677,
+      "volume": 89037000
     },
     "AMD": {
       "name": "AMD",
       "market": "US",
       "chg_pct": 1.1159813599559163,
-      "vol_ratio": 1.015943066226159,
-      "volume": 34842057
+      "vol_ratio": 1.020910017222484,
+      "volume": 35012400
     },
     "ADBE": {
       "name": "ADBE",
       "market": "US",
       "chg_pct": 1.304025403528839,
-      "vol_ratio": 1.881659096813495,
-      "volume": 10502198
+      "vol_ratio": 1.8820715418312775,
+      "volume": 10504500
     },
     "PEP": {
       "name": "PEP",
       "market": "US",
       "chg_pct": 2.1250046680914316,
-      "vol_ratio": 3.127404496033724,
-      "volume": 28295286
+      "vol_ratio": 3.1282681571655466,
+      "volume": 28303100
     },
     "CSCO": {
       "name": "CSCO",
       "market": "US",
       "chg_pct": 4.591918179161725,
-      "vol_ratio": 2.9610075050400355,
-      "volume": 80802919
+      "vol_ratio": 3.076001882810268,
+      "volume": 83941000
     },
     "INTC": {
       "name": "INTC",
       "market": "US",
       "chg_pct": 0.3584213755346452,
-      "vol_ratio": 1.3949954691685538,
-      "volume": 152990297
+      "vol_ratio": 1.3961334473472524,
+      "volume": 153115100
     },
     "QCOM": {
       "name": "QCOM",
       "market": "US",
       "chg_pct": 0.4999771585883299,
-      "vol_ratio": 1.9656228988609428,
-      "volume": 23811487
+      "vol_ratio": 1.965995444101085,
+      "volume": 23816000
     },
     "TXN": {
       "name": "TXN",
       "market": "US",
       "chg_pct": 3.1009312645280582,
-      "vol_ratio": 3.535574740311498,
-      "volume": 28898851
+      "vol_ratio": 3.5450500903197866,
+      "volume": 28976300
     },
     "AMAT": {
       "name": "AMAT",
       "market": "US",
       "chg_pct": 0.5175008125373912,
-      "vol_ratio": 1.9466165175183257,
-      "volume": 15658593
+      "vol_ratio": 1.9567242934334328,
+      "volume": 15739900
     },
     "INTU": {
       "name": "INTU",
       "market": "US",
       "chg_pct": 1.36487150642376,
-      "vol_ratio": 2.232840260296134,
-      "volume": 9233442
+      "vol_ratio": 2.2329751964191145,
+      "volume": 9234000
     },
     "BKNG": {
       "name": "BKNG",
       "market": "US",
       "chg_pct": 3.3803348491226943,
-      "vol_ratio": 2.3663363249868015,
-      "volume": 16091158
+      "vol_ratio": 2.366533677057307,
+      "volume": 16092500
     },
     "005930.KS": {
       "name": "삼성전자",
@@ -3272,7 +3272,7 @@
   },
   "insider": {
     "AAPL": {
-      "form4_count_30d": 8
+      "form4_count_30d": 7
     },
     "MSFT": {
       "form4_count_30d": 27
@@ -3290,7 +3290,7 @@
       "form4_count_30d": 7
     },
     "TSLA": {
-      "form4_count_30d": 3
+      "form4_count_30d": 4
     },
     "AVGO": {
       "form4_count_30d": 4
@@ -3302,7 +3302,7 @@
       "form4_count_30d": 10
     },
     "AMD": {
-      "form4_count_30d": 6
+      "form4_count_30d": 5
     },
     "ADBE": {
       "form4_count_30d": 5
@@ -3311,7 +3311,7 @@
       "form4_count_30d": 5
     },
     "CSCO": {
-      "form4_count_30d": 17
+      "form4_count_30d": 16
     },
     "INTC": {
       "form4_count_30d": 0
@@ -3333,6 +3333,12 @@
     }
   },
   "macro": {
+    "cpi_yoy": {
+      "date": "2026-11-01",
+      "value": 337.196,
+      "prev": 337.476,
+      "label": "미국 CPI(전월비 지수)"
+    },
     "unemployment": {
       "date": "2026-11-01",
       "value": 4.0,
@@ -3344,12 +3350,6 @@
       "value": 3.88,
       "prev": 3.88,
       "label": "연방기금금리(%)"
-    },
-    "core_pce": {
-      "date": "2026-10-01",
-      "value": 131.312,
-      "prev": 130.929,
-      "label": "근원 PCE 물가지수"
     },
     "nonfarm_payrolls": {
       "date": "2026-11-01",
@@ -3363,17 +3363,11 @@
       "prev": 195000.0,
       "label": "신규실업수당청구(명)"
     },
-    "consumer_sentiment": {
+    "ppi": {
       "date": "2026-11-01",
-      "value": 51.5,
-      "prev": 48.0,
-      "label": "미시간대 소비자심리지수"
-    },
-    "yield_2s10s": {
-      "date": "2026-12-18",
-      "value": 0.17,
-      "prev": 0.18,
-      "label": "장단기금리차(10Y-2Y,%p)"
+      "value": 290.869,
+      "prev": 295.362,
+      "label": "생산자물가지수(PPI)"
     }
   },
   "short_vol": {
